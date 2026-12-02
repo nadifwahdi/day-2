@@ -12,7 +12,7 @@ ppn = 0.11 * total_belanja
 total_belanja += ppn                              # setelah pajak
 
 # display output
-print("\n\n" + "="*3 + " STRUK PEMBELIAN " + "="*3)
+print("\n\n" + "="*3 + " KWITANSI PEMBELIAN " + "="*3)
 print(f"""
 Menu\t\t: {menu}
 Subtotal\t: Rp. {subtotal:,.0f}
